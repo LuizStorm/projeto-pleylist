@@ -1,0 +1,52 @@
+{
+    "Estilos":{
+        "Funk" : {
+            "Artistas" : {
+                "mc Luna sp" :{
+                    "video" : "https://youtu.be/qJxeNTI66E4?si=WTaC2c2Br_J7BzVc",
+                    "sobre" : "Mc_luna_sp.txt"
+                },
+                "TASHA E TRACIE" : {
+                    "video" : "https://youtu.be/s6dIjPBECXw?si=rJmBeEebGUhNFSTr",
+                    "sobre" : "tasha_e_tracie.txt"
+                }
+            }
+        },
+        "Pop" : {
+            "Artistas" : {
+                "Billie eilish" :{
+                    "video" : "https://youtu.be/V9PVRfjEBTI?si=lCG_yErI0bkxhBXg",
+                    "sobre" : "billie_eilish.txt"
+                },
+                "Kali Uchis" : {
+                    "video" : "https://youtu.be/8F7Q-4PZCjA?si=_NMWPSBLh9ye3ncv",
+                    "sobre" : "kali_uchis.txt"
+                }
+            }
+        },
+        "Sertanejo" : {
+            "Artistas" : {
+                "marilia mendonça" :{
+                    "video" : "https://youtu.be/JPWjJlNtE_w?si=dROyxYioqbdw2YuK",
+                    "sobre" : "marilia_mendonça.txt"
+                },
+                "maiara e maraisa" : {
+                    "video" : "https://youtu.be/Jzl_nrTkfIM?si=eZCQT0H0I4RjfBf6",
+                    "sobre" : "maiara_e_maraisa.txt"
+                }
+            }
+        },
+        "Pagode" : {
+            "Artistas" : {
+                "Péricles" :{
+                    "video" : "https://youtu.be/T3Y6RRSDm4o?si=G7ekqvauEss5W9Yi",
+                    "sobre" : "pericles.txt"
+                },
+                "Menos É Mais" : {
+                    "video" : "https://youtu.be/eAIivxKZYZw?si=ru9Qq3dweKNY93Mp",
+                    "sobre" : "menos_e_mais.txt"
+                }
+            }
+        }
+    }
+}
